@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareerPath - Advisor</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      font-weight: 600;
+    }
+    nav h1 {
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+    nav ul {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+    nav ul li {
+      cursor: pointer;
+      transition: color 0.3s;
+    }
+    nav ul li:hover {
+      color: #ffe259;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+    .hero h2 {
+      font-size: 60px;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      background: linear-gradient(to right, #ff416c, #ff4b2b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      color: #f1f1f1;
+    }
+    .btn {
+      background: #ffe259;
+      color: #333;
+      font-weight: bold;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    /* Decorative Shapes */
+    .shape {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.3;
+      animation: float 6s ease-in-out infinite;
+    }
+    .shape1 {
+      width: 150px;
+      height: 150px;
+      background: #ff4b2b;
+      top: 10%;
+      left: 10%;
+    }
+    .shape2 {
+      width: 250px;
+      height: 250px;
+      background: #ffe259;
+      bottom: 15%;
+      right: 10%;
+    }
+    .shape3 {
+      width: 100px;
+      height: 100px;
+      background: #00f2fe;
+      bottom: 30%;
+      left: 25%;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.2);
+      margin-top: 50px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>CareerPath</h1>
+    <ul>
+      <li>Home</li>
+      <li>Careers</li>
+      <li>Quiz</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+    <div class="shape shape3"></div>
+    <h2>Discover Your Dream Career 🚀</h2>
+    <p>One-stop personalized career & education advisor to guide your future.</p>
+    <button class="btn">Get Started</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 CareerPath. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
